@@ -1,6 +1,8 @@
+
+
 demoLive555withFFMPEG
 =====================
-Writen by: Yuval Kashtan <yuvalkashtan@gmail>
+Written by: Yuval Kashtan <yuvalkashtan@gmail>
 2013-10-16
 
 Demonstrate live555 RTSP with FFMPEG H264 support
@@ -25,4 +27,3 @@ This is not a fully working client!
 merly a quick demo 
 
 - for now, you'll have to manually set the width and height in the code
-
